@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261219-220343-jlkr",
+      "title": "Sfeeë",
+      "commanders": [
+        "Sfeeë"
+      ],
+      "guild": {
+        "id": "551CDE6F-3FEC-4F9B-8C17-9223526A8827",
+        "name": "Fk Pushing",
+        "tag": "Ge"
+      },
+      "dateStart": "2026-12-19T14:03:43.000Z",
+      "dateEnd": "2026-12-19T15:06:39.817Z",
+      "dateLabel": "12/19/2026, 10:03:43 PM - 12/19/2026, 11:06:39 PM",
+      "url": "https://fat-bloop.github.io/arcbridge-logs/?report=20261219-220343-jlkr",
+      "publishedBy": "fat-bloop",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 25,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 29,
+        "avgEnemySize": 44
+      }
+    },
+    {
       "id": "20261205-215943-bk80",
       "title": "Aryna Outglow",
       "commanders": [
